@@ -1,0 +1,5 @@
+{
+  "name": "Vercel To-Do List",
+  "description": "A simple To-Do list application built with React for the frontend and Vercel Functions with a Vercel Postgres database for the backend.",
+  "requestFramePermissions": []
+}
